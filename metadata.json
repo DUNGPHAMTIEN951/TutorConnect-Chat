@@ -1,0 +1,5 @@
+{
+  "name": "TutorConnect Chat",
+  "description": "A chat and consultation application for students to connect with tutors and an AI-powered assistant. The AI can provide learning roadmaps and help find suitable tutors.",
+  "requestFramePermissions": []
+}
